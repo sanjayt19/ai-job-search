@@ -13,7 +13,7 @@ framework_version: 1.0.0
 - **Languages:** English (full professional), Hindi (native), Gujarati (native)
 - **CV language:** English
 - **Status:** Employed — Marketing Manager, AMER & LatAm, Quantum Lifecycle Partners (Oct 2020–present)
-- **Constraints:** Targeting senior marketing roles in Toronto and the Greater Toronto Area (GTA). Open to hybrid/onsite in the GTA; relocation outside Canada not desired.
+- **Constraints:** Targeting senior in-house marketing roles. **Location:** hybrid or onsite in Toronto/GTA, or fully remote globally. **Salary floor:** $110,000 CAD base minimum. **Employer type:** in-house only (no agencies). Relocation outside GTA not desired unless role is fully remote.
 
 ## Education
 

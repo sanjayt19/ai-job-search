@@ -45,9 +45,13 @@ When a job posting mentions these keywords, it's a **strong behavioral fit**:
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
 - "Maintain existing brand guidelines only" with no execution autonomy
-- Pure agency/vendor-management role with no strategic input
-- Heavy travel (>25%) or relocation outside GTA
-- Role isolated from sales/revenue with no funnel accountability
+- Heavy travel (>25%)
+- Sector with steep learning curve and no transferable marketing motion
+
+When a job posting mentions these, treat as **deal-breaker** (exclude or veto in `/rank`):
+- Agency, consultancy, or marketing-services employer (in-house only)
+- Base salary below $110,000 CAD without clear total-comp exception
+- Requires relocation outside GTA when the role is not fully remote
 
 ## Management Style Preferences
 - Prefers coaching while staying personally involved in high-stakes campaigns

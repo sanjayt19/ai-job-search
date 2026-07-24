@@ -71,24 +71,37 @@ LinkedIn CLI equivalents:
 -q "B2B marketing manager" -l "Toronto, Ontario, Canada"
 ```
 
-### Priority 4: Broader Net (GTA + Remote Canada)
+### Priority 4: Broader Net (GTA + Remote)
 
 ```
-site:linkedin.com/jobs "Marketing Director" "Greater Toronto Area"
-site:linkedin.com/jobs "Senior Marketing Manager" remote Canada
+site:linkedin.com/jobs "Senior Marketing Manager" "Greater Toronto Area"
+site:linkedin.com/jobs "Director of Marketing" remote
+site:linkedin.com/jobs "Senior Marketing Manager" remote
 site:indeed.ca "marketing director" Mississauga OR Markham OR Vaughan
 ```
+
+LinkedIn CLI equivalents:
+```
+-q "senior marketing manager" -l "Toronto, Ontario, Canada" --remote hybrid
+-q "director of marketing" -l "Remote" --remote remote
+-q "head of marketing" -l "Remote" --remote remote
+```
+
+**Employer filter (post-search):** Exclude agency, consultancy, and marketing-services employers — in-house only. Veto in `/rank` if company type is unclear, flag for review.
 
 ## Location Filter
 
 When evaluating results, verify the job location is within reasonable commute distance:
 
-- **Ideal:** Toronto (downtown, midtown, east/west end)
+- **Ideal:** Toronto (downtown, midtown, east/west end); hybrid or onsite
 - **Acceptable:** GTA — Mississauga, Markham, Vaughan, Brampton, Oakville, Burlington, Richmond Hill
-- **Borderline:** Hamilton, Kitchener-Waterloo (~1 hr+ commute)
-- **Too far / FAIL:** Requires relocation outside Ontario or Canada
+- **Acceptable:** Fully remote (global — no geographic restriction)
+- **Borderline:** Hamilton, Kitchener-Waterloo (~1 hr+ commute) for onsite/hybrid only
+- **Too far / FAIL:** Requires onsite relocation outside GTA when role is not fully remote
 
-Remote within Canada: PASS (flag for user — confirm preference per role).
+**Compensation filter:** Minimum base $110,000 CAD. Flag or exclude postings below this threshold.
+
+Remote globally: PASS. Hybrid/onsite in GTA: PASS.
 
 ## Date Filter
 

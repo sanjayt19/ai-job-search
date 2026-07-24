@@ -14,7 +14,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ### Identity
 - **Name:** Sanjay Trivedi
-- **Location:** Toronto, ON, Canada (targeting Toronto and GTA)
+- **Location:** Toronto, ON, Canada (targeting Toronto and GTA; open to hybrid/onsite in GTA or fully remote globally)
 - **Phone:** 416-302-3547
 - **Email:** strivedi07@gmail.com
 - **LinkedIn:** https://www.linkedin.com/in/santrivedi
@@ -78,14 +78,15 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - Using AI and automation (Cursor, Claude, N8N) to multiply marketing team output
 
 ### Target Sectors
-- **B2B SaaS / Tech:** Growth-stage companies in Toronto/GTA needing senior marketing leadership
-- **Professional Services / B2B:** Companies where full-funnel marketing ownership is valued
+- **Broad in-house B2B:** Open across sectors where marketing skills transfer (SaaS, tech, professional services, manufacturing, sustainability, healthcare, etc.)
+- **Allied sectors preferred:** Roles adjacent to past experience (IT lifecycle, B2B services, professional services) where skills map easily, without requiring deep sector lock-in
 - **Target titles:** Senior Marketing Manager, Director of Marketing, Head of Marketing, Demand Gen Director
 
 ### Deal-breakers
-- Relocation required outside GTA/Canada
-- Roles with no connection to revenue or pipeline outcomes (pure admin)
-- *(Confirm with user: salary floor, hybrid vs. remote preference, agency vs. in-house preference)*
+- **Salary:** Minimum base salary $110,000 CAD (roles below this are excluded unless total comp clearly compensates)
+- **Employer type:** In-house only — no agency, consultancy, or marketing-services firms
+- **Relocation:** Required relocation outside GTA (when not fully remote)
+- **Role fit:** Pure admin with no connection to revenue or pipeline outcomes
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

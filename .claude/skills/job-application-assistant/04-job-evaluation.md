@@ -50,10 +50,17 @@ Does the role and company culture match the behavioral profile?
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
 - Toronto or GTA (Mississauga, Markham, Vaughan, Brampton, Oakville): **PASS**
-- Hybrid with occasional Toronto office: **PASS**
-- Fully remote within Canada: **PASS** (flag for user preference)
-- Requires relocation outside GTA/Canada: **FAIL**
+- Hybrid with Toronto/GTA office: **PASS**
+- Fully remote — global: **PASS**
+- Fully remote within Canada: **PASS**
+- Requires relocation outside GTA (onsite/hybrid, not remote): **FAIL**
 - Frequent international travel (>25%): **FLAG**
+
+### 4b. Employer Type & Compensation (Pass/Fail)
+- In-house employer (product/company marketing team): **PASS**
+- Agency, consultancy, or marketing-services firm: **FAIL** (deal-breaker)
+- Base salary ≥ $110,000 CAD (or not stated): **PASS**
+- Base salary stated below $110,000 CAD: **FAIL** unless total compensation (OTE, bonus, equity) clearly exceeds floor — **FLAG** for user review
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -66,20 +73,20 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- Senior marketing leadership in Toronto (Senior Marketing Manager, Director of Marketing, Head of Marketing, VP Marketing at right-sized company)
+- Senior in-house marketing leadership (Senior Marketing Manager, Director of Marketing, Head of Marketing, VP Marketing at right-sized company)
 - Roles combining strategy, demand gen, and marketing operations — not pure brand or pure ops
-- B2B companies (SaaS, tech, professional services) where full-funnel ownership is valued
+- **Broad sector appetite:** B2B in-house across transferable sectors; allied sectors (IT lifecycle, professional services, sustainability, tech) are a plus but not required
 - Environments that reward building systems and using modern tools (including AI) to multiply impact
 
 **Motivation filter:**
 - Tasks that energize: Building pipeline engines, designing CRM/automation workflows, running integrated campaigns, aligning marketing with sales, coaching small teams, vendor strategy, event marketing, using AI to automate repetitive work
-- Tasks that drain: Pure admin with no strategic input, maintaining legacy systems with no improvement mandate, roles with no connection to revenue outcomes
-- Non-task factors: Autonomy, cross-functional access, modern martech stack, growth-stage company with room to build
+- Tasks that drain: Pure admin with no strategic input, maintaining legacy systems with no improvement mandate, roles with no connection to revenue outcomes, agency client-service models
+- Non-task factors: Autonomy, cross-functional access, modern martech stack, in-house ownership of outcomes
 
 **Life situation alignment:**
-- **Security:** Currently employed; selective about moves — target roles should represent clear step up or better fit
-- **Flexibility:** Toronto-based; hybrid acceptable — confirm per role
-- **Professional development:** Interested in AI-augmented marketing leadership; wants roles where innovation is valued
+- **Security:** Currently employed; selective about moves — minimum $110,000 CAD base; target roles should represent clear step up or better fit
+- **Flexibility:** Hybrid/onsite in Toronto/GTA or fully remote globally
+- **Professional development:** Interested in AI-augmented marketing leadership; wants in-house roles where innovation is valued
 
 ### 6. Salary Benchmark (Optional)
 
