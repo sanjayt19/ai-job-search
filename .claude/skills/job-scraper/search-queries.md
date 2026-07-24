@@ -105,7 +105,9 @@ Remote globally: PASS. Hybrid/onsite in GTA: PASS.
 
 ## Date Filter
 
-Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed.
+Only include jobs posted within the last **3 days** by default (competitive senior roles fill quickly). Widen to 7 days only when a run returns too few results, or when the user asks for a broader net. If a posting date cannot be determined, include it but flag as "date unknown".
+
+LinkedIn CLI: `--jobage 1` or `--jobage 3` by default (not 14). freehire CLI: `--jobage 3`.
 
 ## Adapting Queries
 
