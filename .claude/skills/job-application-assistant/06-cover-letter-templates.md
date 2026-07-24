@@ -174,3 +174,38 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 - Export as PDF to preserve formatting
 - Name files clearly: "[Your Name] CV" and "[Your Name] Cover Letter"
 - Follow all employer instructions regarding anonymity or specific materials
+
+---
+
+## Sanjay Trivedi — Voice and Structure Reference
+
+*Calibrated from `documents/applications/_generic_cover/cover_letter.pdf`. Tailored letters use `cover.cls` LaTeX; match this voice.*
+
+### Default narrative arc (adapt per posting)
+1. **Opening:** Role at [Company] + career arc (agency → in-house Canada) + builder motivation
+2. **Quantum proof:** Zero-to-one marketing function; metrics (456→2,000+ leads, 18.8k→81k traffic, 40% YoY pipeline)
+3. **Agency + in-house bridge:** Strategy with leadership, pipeline with sales, hands-on in ad platforms/CRM when needed
+4. **Company-specific paragraph:** Why this employer — **required** in every tailored letter (trim generic content to stay on one page)
+5. **Close:** Soft invitation + "Best,"
+
+### Example opening (tailored — replace bracketed fields)
+```latex
+\lettercontent{Dear Hiring Manager,}
+
+\lettercontent{I am writing about the [Role Title] role at [Company]. I have spent twelve years in marketing, split between top-tier agencies in India (Ogilvy, McCann) and in-house roles in Canada. What I keep coming back to is work where I get to build something from the ground up and stay close enough to it to actually make it work.}
+```
+
+### Example Quantum paragraph (metrics grounded in profile)
+```latex
+\lettercontent{For the last four years I have been the first dedicated marketer for Quantum Lifecycle Partners in Canada and Latin America. There was no team, no CRM, and no playbook when I started. I set the strategy, built the systems, and ran the day to day across six business lines. Tracked leads grew from 456 to more than 2,000 a year, web traffic from about 18,800 to over 81,000, and qualified pipeline grew 40 percent year over year.}
+```
+
+### AI mention (understated; use Claude Code in tailored letters)
+```latex
+\lettercontent{I am also self taught in using AI tools such as Cursor, N8N, and Claude Code to build small internal automations and cut down manual work. It is not a headline for me, just part of how I work now.}
+```
+
+### When to use bullets vs. prose
+- **Default:** Prose paragraphs matching Sanjay's generic letter voice
+- **Use bullets** when the posting lists 4+ distinct requirements — wrap in the Raleway `\fontspec` block per template rules above
+- **Word budget:** Generic letter is ~380 words; tailored letters must stay ≤300 words body text for 1-page LaTeX — add company paragraph by trimming the bridge or capabilities paragraph
