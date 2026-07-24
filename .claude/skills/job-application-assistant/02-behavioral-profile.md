@@ -4,51 +4,58 @@ framework_version: 1.0.0
 
 # Behavioral Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- You can use results from PI, DISC, Myers-Briggs, StrengthsFinder, or a self-assessment -->
-
 ## Overview
-[YOUR_NAME]'s behavioral assessment identifies them as a **[PROFILE_TYPE]** pattern. [1-2 SENTENCE_SUMMARY].
+Sanjay's profile reads as a **builder-operator**: someone who owns strategy and stays close to execution. He thrives when building systems from scratch, running lean teams that punch above their weight, and acting as the go-to marketing resource across a business. *[Inferred from LinkedIn About — review before relying on this]*
 
 ## Core Behavioral Drives
 
 | Drive | Level | Meaning |
 |-------|-------|---------|
-| [DRIVE_1] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_2] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_3] | [LEVEL] | [DESCRIPTION] |
-| [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
+| Ownership | High | Comfortable owning the full funnel from CRM architecture to campaign delivery and vendor management |
+| Execution bias | High | "Brand strategy without execution is just a PowerPoint" — prefers shipping over slides |
+| Systems thinking | High | Builds repeatable engines (CRM, automation, dashboards) rather than one-off campaigns |
+| Autonomy | High | Self-taught in AI/automation; proactively builds tools to multiply team output |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Zero-to-one builder:** Walked into Quantum with no CRM, no automation, no demand gen — built every piece and turned it into a pipeline machine.
+- **Full-stack marketer:** Spans brand strategy (Ogilvy/McCann) and performance/demand gen (Quantum); rare combination of agency creative rigor and in-house revenue accountability.
+- **Stakeholder translator:** Aligns marketing with sales and product; makes funnel data trustworthy enough that sales trusts marketing's numbers.
+- **Lean-team multiplier:** Uses AI and automation (Cursor, Claude, N8N) to make a small team deliver like one three times its size.
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Roles with end-to-end ownership of marketing strategy and operations
+- Environments that value both brand and pipeline — not siloed into one or the other
+- Cross-functional collaboration with sales, product, and leadership
+- Building or fixing broken marketing functions rather than maintaining mature playbooks only
+- Distributed, multi-market teams with clear revenue accountability
 
 ## Growth Areas (frame positively in applications)
-- **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
-- **[AREA_2]:** [HOW_TO_FRAME_IT_POSITIVELY]
+- **HubSpot depth:** Working knowledge today; frame as fast learner with deep Act-On/Salesforce automation experience as the foundation.
+- **Large-team leadership:** Most recent leadership is a small team (1 direct, 2 indirect); frame agency team management (2–3+ reports at Ogilvy/McCann) and vendor orchestration as leadership at scale through influence.
 
 ## Mapping to Job Posting Language
 
 When a job posting mentions these keywords, it's a **strong behavioral fit**:
-- [KEYWORD_OR_PHRASE_THAT_MATCHES_YOUR_STYLE]
-- [ANOTHER_KEYWORD]
+- "Build the marketing function" / "first marketing hire"
+- "Full-funnel" / "demand generation" / "pipeline"
+- "Marketing operations" / "martech" / "marketing automation"
+- "Cross-functional" / "sales alignment" / "revenue marketing"
+- "Owner mentality" / "hands-on leader" / "player-coach"
+- "Data-driven" / "attribution" / "ROI"
 
 When a job posting mentions these, flag as **potential friction** (not deal-breaker):
-- [KEYWORD_OR_PHRASE_THAT_MIGHT_CLASH]
-- [ANOTHER_KEYWORD]
+- "Maintain existing brand guidelines only" with no execution autonomy
+- Pure agency/vendor-management role with no strategic input
+- Heavy travel (>25%) or relocation outside GTA
+- Role isolated from sales/revenue with no funnel accountability
 
 ## Management Style Preferences
-- [WHAT_MANAGEMENT_STYLE_WORKS_FOR_YOU]
-- [WHAT_DOESN'T_WORK]
+- Prefers coaching while staying personally involved in high-stakes campaigns
+- Comfortable managing up (stakeholder alignment) and across (sales, product, vendors)
+- Does not thrive in purely bureaucratic approval chains with no room to experiment
 
 ## Using This in Applications
-- **Cover letters:** [HOW_TO_WEAVE_IN_BEHAVIORAL_STRENGTHS]
-- **CV:** [WHAT_TO_EMPHASIZE]
-- **Interviews:** [WHAT_STAR_EXAMPLES_TO_USE]
-- **Don't overstate:** [WHAT_NOT_TO_CLAIM]
+- **Cover letters:** Lead with builder-operator narrative — strategy plus systems plus results. Voice should be confident and direct, not apologetic. Match the "marketing purist with an engineering mindset" register from LinkedIn.
+- **CV:** Emphasize measurable pipeline outcomes at Quantum and brand launch scale at Ogilvy/McCann.
+- **Interviews:** Use Quantum zero-to-one story for leadership/ownership questions; Reliance Jio or cement brand launches for scale/complexity questions; AI automation for innovation/efficiency questions.
+- **Don't overstate:** Do not claim deep HubSpot admin expertise, large-team people management (10+ directs), or pure product management ownership unless the posting specifically maps to adjacent experience.

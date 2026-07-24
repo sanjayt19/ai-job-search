@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Sanjay Trivedi
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Sanjay Trivedi, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -16,67 +13,79 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
-- **Languages:** [YOUR_LANGUAGES]
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **Name:** Sanjay Trivedi
+- **Location:** Toronto, ON, Canada (targeting Toronto and GTA)
+- **Phone:** 416-302-3547
+- **Email:** strivedi07@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/santrivedi
+- **Languages:** English (full professional), Hindi (native), Gujarati (native)
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed — Marketing Manager, AMER & LatAm, Quantum Lifecycle Partners (Oct 2020–present)
+- **LinkedIn headline:** "Marketing Leader | Built pipeline engines from zero | Ex Ogilvy, McCann | AI workflow builder (Cursor, Claude, N8N)"
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Certificate, Digital Marketing** (2021–2022) - York University
+- **MBA, Marketing & Finance** (2009–2011) - Devi Ahilya Vishwavidyalaya
+- **Bridging Program, Sales & Marketing Connections** (2019) - Humber College
+- **B.Sc., Zoology/Animal Biology** - St. Xavier's College
+- **Growth Marketing mentorship** - GrowthSchool
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Marketing Manager, AMER & LatAm** (Oct 2020–Present) - **Quantum Lifecycle Partners** (Toronto, ON)
+  - First dedicated marketer for the region; built marketing function from zero
+  - 40% YoY qualified pipeline growth; 4.5x qualified leads and 4.3x web traffic over four years
+  - 15% lead-to-opportunity conversion; CRM, automation, paid media, events across six business lines
+  - Managed team of 1 direct and 2 indirect reports plus vendors across time zones
+- **Inside Sales, Print & Marketing Services** (Aug 2019–Sep 2020) - **Staples Canada** (Mississauga, ON)
+  - 125% of revenue targets; managed Back-to-School 2020 national marketing campaign
+- **Account Director** (Feb 2018–Feb 2019) - **Ogilvy & Mather** (India)
+  - Launched two cement brands; ~10% market share increase; managed team of 2–3
+- **Account Supervisor** (May 2016–Feb 2018) - **McCann Worldgroup** (India)
+  - Reliance Jio nationwide launch; four men's personal care product launches
+- **Senior Account Manager** (Apr 2014–Apr 2016) - **Marshmallow** (India)
+- **Account Executive** (Dec 2011–Feb 2013) - **MSLGROUP** (India)
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Demand generation, full-funnel marketing, multi-channel campaigns, CRM/marketing automation, paid media, GTM planning, event marketing, budget/vendor management, attribution and reporting
+- **Secondary:** Product marketing, SEO, HubSpot (working knowledge), AI workflow automation
+- **Domain:** B2B marketing, agency brand strategy, IT lifecycle/sustainability (Quantum), SMB marketing (Staples)
+- **Software:** Salesforce, Act-On, Freshmarketer, Google Ads, Cursor, Claude, N8N, reporting dashboards
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- Google Analytics Essential Training
+- Become a Digital Marketer; Growth Hacking Foundations
+- Social Media Marketing with Facebook and Twitter
+- Certificate in Digital Marketing — York University (2021–2022)
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- None
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Star Performer of the Month (January 2013; October at MSLGROUP)
+- Recommended for Business Strategy; Recommended for Research
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Builder-operator** - owns strategy and execution; builds systems, not just campaigns
+- **Zero-to-one mindset** - thrives building marketing functions from scratch
+- **Strengths:** Full-funnel ownership, sales alignment, agency-trained brand rigor, AI-augmented lean-team delivery
+- **Growth areas:** HubSpot depth (working knowledge); large-team director+ scale (10+ directs)
+- **Thrives in:** B2B growth environments, cross-functional teams, build/fix mandates, revenue-accountable marketing
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Building pipeline engines and marketing operations from zero
+- Combining brand strategy with demand gen and measurable revenue impact
+- Using AI and automation (Cursor, Claude, N8N) to multiply marketing team output
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- **B2B SaaS / Tech:** Growth-stage companies in Toronto/GTA needing senior marketing leadership
+- **Professional Services / B2B:** Companies where full-funnel marketing ownership is valued
+- **Target titles:** Senior Marketing Manager, Director of Marketing, Head of Marketing, Demand Gen Director
 
 ### Deal-breakers
-<!-- Hard constraints on job search -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Relocation required outside GTA/Canada
+- Roles with no connection to revenue or pipeline outcomes (pure admin)
+- *(Confirm with user: salary floor, hybrid vs. remote preference, agency vs. in-house preference)*
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

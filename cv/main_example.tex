@@ -1,18 +1,11 @@
-%% Example CV - [YOUR_NAME]
-%% Comprehensive overview of all competencies, experience, and achievements.
-%% Use as a master reference when tailoring role-specific CVs.
-%%
-%% SETUP: Run /setup to populate this with your actual information.
+%% Master CV - Sanjay Trivedi
+%% Comprehensive overview for tailoring role-specific CVs.
 %% Compile with: lualatex main_example.tex
-%% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
 \documentclass[11pt,a4paper,sans]{moderncv}
 \moderncvstyle{banking}
 \moderncvcolor{blue}
 
-% Force both first and last name AND section headings to render in moderncv
-% blue (color1). Default banking on lualatex+MiKTeX leaves these black, which
-% looks inconsistent with the rest of the blue accent scheme.
 \renewcommand*{\firstnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\lastnamestyle}[1]{{\fontsize{34}{36}\bfseries\upshape\color{color1}#1}}
 \renewcommand*{\sectionstyle}[1]{{\sectionfont\color{color1}#1}}
@@ -24,141 +17,111 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Sanjay Trivedi - CV},
     pdfpagemode=FullScreen,
 }
-\usepackage[scale=0.80]{geometry}
+\usepackage[scale=0.77]{geometry}
 \usepackage{import}
+\usepackage{needspace}
 
-% personal data
-\name{[First]}{[Last]}
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
-\extrainfo{\href{[https://linkedin.com/in/your-profile]}{LinkedIn}, \href{[https://github.com/your-username]}{GitHub}}
+\name{Sanjay}{Trivedi}
+\address{Toronto, ON, Canada}{}{}
+\phone[mobile]{416-302-3547}
+\email{strivedi07@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/santrivedi}{LinkedIn}}
 
 \begin{document}
 
 \makecvtitle
 
-% ============================================================
-%     PROFILE STATEMENT
-% ============================================================
-
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
-
-% ============================================================
-%     CORE COMPETENCIES
-% ============================================================
+\small{Marketing leader with 12+ years spanning top-tier agencies (Ogilvy, McCann) and in-house B2B roles, including building a regional marketing function from zero as a company's first dedicated marketing hire. Grew qualified pipeline 40\% year over year and lead-to-opportunity conversion to 15\% while managing six business lines across AMER and LatAm. Combines brand strategy rigor with hands-on demand gen, CRM architecture, and marketing automation. Uses AI tools such as Cursor, Claude, and N8N to multiply output on a lean team.}
 
 \section{Core Competencies}
 \vspace{1pt}
 \begin{itemize}
-
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
-
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
-
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
-
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
-
+\item \textbf{Demand Generation \& Full-Funnel Marketing}: Multi-channel campaigns, lifecycle programs, paid search, email nurture, events, pipeline and attribution tracking
+\item \textbf{Marketing Operations \& Martech}: CRM architecture (Salesforce, Act-On, Freshmarketer), automation workflows, reporting dashboards, HubSpot (working knowledge)
+\item \textbf{Brand Strategy \& GTM}: Integrated campaigns, product launches, multi-brand portfolio marketing, agency-trained creative and production oversight
+\item \textbf{Leadership \& Stakeholder Management}: Team coaching, vendor and agency management, sales and product alignment, cross-functional revenue marketing
+\item \textbf{AI \& Automation}: Self-taught workflow design with Cursor, Claude, and N8N for reporting, lead routing, and content operations
 \end{itemize}
-
-% ============================================================
-%     PROFESSIONAL EXPERIENCE
-% ============================================================
 
 \section{Professional Experience}
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY--Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2020--Present}{Marketing Manager, AMER \& LatAm}{Quantum Lifecycle Partners}{Toronto, ON}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1 - be specific, use numbers where possible]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
-    \item [Achievement or responsibility 4]
+    \item Hired as first dedicated marketer; built regional marketing function from zero across six business lines and multiple countries
+    \item Grew qualified sales pipeline 40\% YoY; 4.5x qualified leads and 4.3x web traffic over four years; 15\% lead-to-opportunity conversion
+    \item Built CRM, campaign calendars, lifecycle automation, email programs, paid media, and attribution dashboards (Act-On, Freshmarketer)
+    \item Planned trade shows and events end to end; sourced, negotiated, and managed marketing vendors and agencies
+    \item Partnered with Sales, SDR, and Product on buyer journey; managed 1 direct and 2 indirect reports across time zones
 \end{itemize}}}
 
 \vspace{3pt}
-
-% --- Previous Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2019--2020}{Inside Sales, Print \& Marketing Services}{Staples Canada}{Mississauga, ON}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
-    \item [Achievement or responsibility 3]
+    \item Exceeded revenue targets by 125\%; sole team member managing national Back-to-School 2020 marketing campaign
+    \item Consultative selling and SMB marketing advisory for print and marketing services contracts
 \end{itemize}}}
 
 \vspace{3pt}
-
-% --- Earlier Role ---
-\item{\cventry{[YYYY--YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\needspace{5\baselineskip}
+\item{\cventry{2018--2019}{Account Director}{Ogilvy \& Mather}{India}{}{\vspace{1pt}
 \begin{itemize}
-    \item [Achievement or responsibility 1]
-    \item [Achievement or responsibility 2]
+    \item Launched two cement brands from positioning through market; directed integrated TV, print, and outdoor campaigns
+    \item Managed team of 2--3; increased client market share by $\sim$10\%
+\end{itemize}}}
+
+\vspace{3pt}
+\needspace{5\baselineskip}
+\item{\cventry{2016--2018}{Account Supervisor}{McCann Worldgroup}{India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Led Reliance Jio nationwide telecom launch and four men's personal care product launches across regional languages
+    \item Directed end-to-end TV, print, and outdoor production; managed cross-functional agency teams on time and budget
+\end{itemize}}}
+
+\vspace{3pt}
+\needspace{5\baselineskip}
+\item{\cventry{2013--2016}{Senior Account Manager}{Marshmallow}{India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Account lead on healthcare, hospitality, and CPG brands; rebranding campaigns contributing to 30\% market share gains
+\end{itemize}}}
+
+\vspace{3pt}
+\needspace{5\baselineskip}
+\item{\cventry{2011--2013}{Account Executive}{MSLGROUP}{India}{}{\vspace{1pt}
+\begin{itemize}
+    \item Integrated campaigns for hospitality and healthcare clients; market research and pre-opening brand activities
 \end{itemize}}}
 
 \end{itemize}
 
-% ============================================================
-%     EDUCATION
-% ============================================================
-
-\section{Education}
+\section{Education \& Professional Development}
 \vspace{1pt}
 \begin{itemize}
-
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
-}}
-
+\item{\cventry{2021--2022}{Certificate, Digital Marketing}{York University}{Toronto, ON}{}{}}
 \vspace{3pt}
-
-\item{\cventry{[YYYY--YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
-}}
-
+\item{\cventry{2009--2011}{MBA, Marketing \& Finance}{Devi Ahilya Vishwavidyalaya}{India}{}{}}
+\vspace{3pt}
+\item{\cventry{2019}{Bridging Program, Sales \& Marketing Connections}{Humber College}{Toronto, ON}{}{}}
 \end{itemize}
 
-% ============================================================
-%     LANGUAGES
-% ============================================================
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item Google Analytics Essential Training; Growth Hacking Foundations; Digital Marketing \& Product Marketing certifications
+\end{itemize}
 
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item [Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).
+\item English (full professional), Hindi (native), Gujarati (native)
 \end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item [Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
-\end{itemize}
-
-% ============================================================
-%     REFERENCES
-% ============================================================
 
 \section{References}
 \vspace{1pt}
