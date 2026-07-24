@@ -108,3 +108,35 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - Default to the language of the job posting
 - Cover letters in the posting's language should feel natural, not translated
 - Slightly warmer, more personal tone may be acceptable in some languages
+
+## Patterns Observed in Past Applications
+
+*Extracted from Sanjay Trivedi's generic cover letter (`documents/applications/_generic_cover/cover_letter.pdf`). Use these as voice calibration — tailored letters still need company/role specifics per posting.*
+
+### Voice and register
+- **Conversational professional:** Reads like a confident person talking, not corporate boilerplate. Example: "What I keep coming back to, and what I am looking for more of, is work where I get to build something from the ground up and stay close enough to it to actually make it work."
+- **Understated confidence:** States facts and outcomes without hype. Avoids "passionate", "excited to apply", "perfect fit".
+- **Modest framing for AI:** AI is practical, not a gimmick. Example pattern: "It is not a headline for me, just part of how I work now." When `/apply` mentions AI tooling, reference **Claude Code** by name (workspace rule) while keeping this understated tone.
+- **Soft close:** "If any of the above sounds like the kind of person you are looking for, I would love to talk." — not begging, not over-eager.
+
+### Structure (generic letter pattern)
+1. **Career arc opener** — agency (Ogilvy, McCann) + in-house Canada; what motivates him (build from ground up, stay close to execution)
+2. **Proof paragraph** — Quantum zero-to-one story with specific metrics
+3. **Bridge paragraph** — agency brand muscle + in-house operations; "sit with leadership / sit with sales / get in the weeds"
+4. **Supporting capabilities** — AI automation, events, vendors, team coaching, multi-country — woven as prose, not bullets
+5. **Brief close** — invitation to talk, thank you, "Best,"
+
+### Metrics Sanjay uses in prose (grounded in profile)
+- Tracked leads: 456 → 2,000+ per year (four years)
+- Web traffic: ~18,800 → 81,000+ per year
+- Qualified pipeline: 40% YoY growth
+- Use these exact figures when citing Quantum outcomes in cover letters
+
+### Format preferences
+- **Prose over bullets** in the generic letter — bullets are OK in tailored LaTeX letters when mapping requirements, but default to paragraph flow matching this voice
+- Generic salutation in master letter: "Hello," — **tailored letters:** use "Dear [Name]," or "Dear Hiring Manager," per posting
+- Sign-off: **Best,** (not "Kind regards" unless posting culture suggests formality)
+
+### Do not import from generic letter into tailored drafts
+- The generic letter has no company-specific motivation paragraph — every `/apply` draft **must** add role + company targeting (replace or shorten a body paragraph to fit 1-page budget)
+- No role title in opening — tailored letters must name the role and company in the first paragraph

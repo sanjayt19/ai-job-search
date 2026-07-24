@@ -4,8 +4,6 @@ framework_version: 1.0.0
 
 # Job Evaluation Framework
 
-<!-- SETUP: Skill match areas and career goals are personalized by running /setup -->
-
 ## Scoring Dimensions
 
 Evaluate each job posting against these five dimensions:
@@ -20,9 +18,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Demand generation, full-funnel marketing, multi-channel campaigns, CRM/marketing automation (Salesforce, Act-On, Freshmarketer), paid media/Google Ads, email and content marketing, GTM planning, event/trade show marketing, budget and vendor management, attribution and reporting, stakeholder management, team leadership (small teams), B2B marketing, brand strategy and integrated campaigns
+**Moderate match areas:** HubSpot (working knowledge), product marketing, SEO (practiced at Quantum), programmatic advertising, ABM, enterprise SaaS-specific motions
+**Weak match areas:** Pure consumer/retail brand marketing (no recent in-house CPG), deep marketing analytics engineering, formal people management at director+ scale (10+ reports), regulated-industry compliance marketing (pharma/finance) without adjacent bridge
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for?
@@ -34,9 +32,9 @@ Does work history align with what they're looking for?
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Senior marketing manager / director-level B2B demand gen, marketing operations, full-funnel growth, agency-to-in-house transition, building marketing from zero, multi-brand portfolio marketing, North American B2B (Quantum, Staples)
+**Moderate:** Product marketing, growth marketing, brand marketing (strong agency background, less recent pure brand in-house), SaaS-specific GTM
+**Entry-level:** N/A — 12+ years experience; junior or coordinator roles are overqualified
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -48,13 +46,21 @@ Does the role and company culture match the behavioral profile?
 | 40-59 | Some friction areas |
 | 0-39 | Significant culture mismatch |
 
-**Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
+**Red flags to research:** Marketing siloed from sales with no revenue accountability, pure maintenance role with no build mandate, heavy bureaucracy, toxic Glassdoor patterns, leadership turnover in marketing, "brand only" roles with no funnel metrics.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+- Toronto or GTA (Mississauga, Markham, Vaughan, Brampton, Oakville): **PASS**
+- Hybrid with Toronto/GTA office: **PASS**
+- Fully remote — global: **PASS**
+- Fully remote within Canada: **PASS**
+- Requires relocation outside GTA (onsite/hybrid, not remote): **FAIL**
+- Frequent international travel (>25%): **FLAG**
+
+### 4b. Employer Type & Compensation (Pass/Fail)
+- In-house employer (product/company marketing team): **PASS**
+- Agency, consultancy, or marketing-services firm: **FAIL** (deal-breaker)
+- Base salary ≥ $110,000 CAD (or not stated): **PASS**
+- Base salary stated below $110,000 CAD: **FAIL** unless total compensation (OTE, bonus, equity) clearly exceeds floor — **FLAG** for user review
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?
@@ -67,19 +73,20 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Senior in-house marketing leadership (Senior Marketing Manager, Director of Marketing, Head of Marketing, VP Marketing at right-sized company)
+- Roles combining strategy, demand gen, and marketing operations — not pure brand or pure ops
+- **Broad sector appetite:** B2B in-house across transferable sectors; allied sectors (IT lifecycle, professional services, sustainability, tech) are a plus but not required
+- Environments that reward building systems and using modern tools (including AI) to multiply impact
 
-**Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+**Motivation filter:**
+- Tasks that energize: Building pipeline engines, designing CRM/automation workflows, running integrated campaigns, aligning marketing with sales, coaching small teams, vendor strategy, event marketing, using AI to automate repetitive work
+- Tasks that drain: Pure admin with no strategic input, maintaining legacy systems with no improvement mandate, roles with no connection to revenue outcomes, agency client-service models
+- Non-task factors: Autonomy, cross-functional access, modern martech stack, in-house ownership of outcomes
 
-**Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+**Life situation alignment:**
+- **Security:** Currently employed; selective about moves — minimum $110,000 CAD base; target roles should represent clear step up or better fit
+- **Flexibility:** Hybrid/onsite in Toronto/GTA or fully remote globally
+- **Professional development:** Interested in AI-augmented marketing leadership; wants in-house roles where innovation is valued
 
 ### 6. Salary Benchmark (Optional)
 
@@ -88,18 +95,7 @@ If the salary lookup tool is configured (`salary_data.json` exists), look up the
 python salary_lookup.py "<Company Name>" --json
 ```
 
-If a city is known from the posting, add `--city "<City>"` to narrow results.
-
-Present findings as:
-```
-### Salary Benchmark
-| Metric | Value |
-|--------|-------|
-| [Category] index | XX.X (+/-X.X% vs baseline) |
-| Overall index | XX.X (+/-X.X% vs baseline) |
-```
-
-Interpret results relative to the baseline defined in the data file's metadata. For index-based data, higher typically means above-market compensation.
+If a city is known from the posting, add `--city "Toronto"` to narrow results.
 
 If the salary tool is not configured, skip this section.
 
@@ -133,7 +129,7 @@ Present the evaluation as:
 
 ### Company Research Checklist
 - [ ] Checked company website (mission, values, recent news)
-- [ ] Checked review sites (Glassdoor, Jobindex, etc.)
+- [ ] Checked review sites (Glassdoor, Indeed, etc.)
 - [ ] Checked LinkedIn for team size, recent hires, connections
 - [ ] Checked media for restructuring, growth, or workplace issues
 - [ ] Identified network contacts who may know the team/manager
