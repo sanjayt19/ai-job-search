@@ -110,6 +110,12 @@ def main() -> int:
     state = load_state()
     if args.reset:
         state = {"offset": 0, "total_runs": 0}
+        save_state(state)
+        if args.json:
+            print(json.dumps({"reset": True, "offset": 0}, indent=2))
+        else:
+            print("Company scan rotation reset to offset 0.")
+        return 0
 
     offset = int(state.get("offset", 0)) % len(companies)
     batch_size = max(1, min(args.batch_size, len(companies)))
