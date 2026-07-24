@@ -40,6 +40,7 @@ Optional arguments:
 1. Read `job_scraper/seen_jobs.json` (create if missing - start with `{"seen": {}}`)
 2. Read `job_search_tracker.csv` to extract already-applied companies+roles
 3. Read `search-queries.md` (this directory) for the search strategy
+4. If `job_scraper/target_companies.csv` exists, note it is available for Step 1d (company career-page scan). Run `python3 tools/company_scan_batch.py --batch-size 50 --json` to get the next rotation batch.
 
 ### Step 1: Search
 
@@ -65,7 +66,7 @@ For each **enabled** portal skill:
 
 1. Read its `SKILL.md` to find the correct `bun run …` invocation and supported flags.
 2. Translate the query terms from `search-queries.md` into that portal's flag format (e.g. `--key`, `--search-string`, `--query`, filter codes — whatever the portal's SKILL.md specifies).
-3. Scope to the last 14 days using the portal's supported recency flag (`--jobage`, `--since <YYYY-MM-DD>`, `--order PublicationDate`, etc. — as documented per portal).
+3. Scope to the last **3 days** by default using the portal's supported recency flag (`--jobage 1` or `--jobage 3` for LinkedIn; `--jobage 3` for freehire — see `search-queries.md`). Widen to 7 days only when results are sparse or the user requests a broader net.
 4. Cap results to ~20 per call using the portal's limit flag.
 5. Use `--format json` for machine-readable output.
 
@@ -81,6 +82,18 @@ Use `WebSearch` for:
 - When bun is unavailable (Step 1a failed)
 
 Use the site-specific query strings from `search-queries.md` directly as WebSearch queries for these portals.
+
+#### 1d. Target company career pages (when `job_scraper/target_companies.csv` exists)
+
+This step runs **in parallel with 1b/1c** — it is not a replacement for portal CLIs.
+
+1. Run `python3 tools/company_scan_batch.py --batch-size 50 --json` to get the next rotation batch (~50 of ~2,750 companies per run).
+2. For each company in the batch with a valid `domain`, execute **at most 2** WebSearch queries from its `suggested_queries` list. Prioritize `site:<domain>` queries with senior marketing role terms.
+3. WebFetch promising URLs; extract the same fields as Step 2. Tag each result with `"source_portal": "target_company"`.
+4. Do **not** WebSearch every company in the batch if early results already yield enough high/medium fits — cap at ~30 WebSearch calls per run to stay efficient.
+5. The list is an **additional reference** (user-provided, incomplete). Missing employers are expected; aggregator searches in 1b/1c still run every time.
+
+If `target_companies.csv` is missing, skip this step silently.
 
 ### Step 2: Fetch & Parse
 

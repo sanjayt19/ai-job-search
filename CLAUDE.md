@@ -88,6 +88,10 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **Relocation:** Required relocation outside GTA (when not fully remote)
 - **Role fit:** Pure admin with no connection to revenue or pipeline outcomes
 
+### Target company list
+- **~2,758 Toronto/GTA employers** in `job_scraper/target_companies.csv` (user-provided, additional reference — not exhaustive)
+- `/scrape` rotates through ~50 companies per run via `tools/company_scan_batch.py` for direct career-page checks
+
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
 - `cover_letters/` - LaTeX cover letters (custom cover.cls template)

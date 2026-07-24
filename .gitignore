@@ -22,6 +22,8 @@ venv/
 salary_data.json
 job_scraper/seen_jobs.json
 job_scraper/notion_sync.json
+job_scraper/company_scan_state.json
+job_scraper/target_companies.csv
 job_scraper/*.md
 *_BehavioralReport.pdf
 linkedin_Profile.pdf

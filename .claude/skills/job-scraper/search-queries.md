@@ -4,7 +4,7 @@
 
 `/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. Primary sources for Sanjay's search:
 
-- **linkedin-search** — `bun run .agents/skills/linkedin-search/cli/src/cli.ts search -l "Toronto, Ontario, Canada" -q "<query>" --jobage 14`
+- **linkedin-search** — `bun run .agents/skills/linkedin-search/cli/src/cli.ts search -l "Toronto, Ontario, Canada" -q "<query>" --jobage 3`
 - **freehire-search** — secondary; tech-focused corpus, may surface some marketing roles at tech companies
 
 The `site:` query templates below are the **WebSearch fallback**.
@@ -116,3 +116,52 @@ LinkedIn CLI: `--jobage 1` or `--jobage 3` by default (not 14). freehire CLI: `-
 - `/scrape broad` → all categories
 
 Consider `/add-portal` for indeed.ca to automate Canada's largest general job board.
+
+---
+
+## Target Company List (Toronto/GTA — additional reference)
+
+**File:** `job_scraper/target_companies.csv` (gitignored — user-provided, not exhaustive)
+
+**Stats:** ~2,758 employers across Toronto (2,139), Mississauga (470), Brampton (108), and nearby GTA cities. Top industries: Financial Services, IT/Software, Real Estate, Construction, Healthcare, Retail.
+
+**Purpose:** Supplement aggregator searches (LinkedIn, Indeed) by checking **employer career pages directly** — often the earliest signal before a role hits LinkedIn. Treat the list as an **additional reference**, not a complete universe; missing companies are expected.
+
+**Rotation:** Never scan all 2,758 in one run. Each `/scrape` uses the batch tool:
+
+```bash
+python3 tools/company_scan_batch.py --batch-size 50 --json
+```
+
+This returns the next 50 companies (round-robin via `job_scraper/company_scan_state.json`) with suggested `site:` queries per company, e.g.:
+
+```
+site:wealthsimple.com "senior marketing manager"
+site:wealthsimple.com director marketing careers
+"Wealthsimple" senior marketing manager careers Toronto
+```
+
+### Company-scan workflow (Step 1d in job-scraper SKILL)
+
+1. Run `company_scan_batch.py` to get the batch (default 50; use 30 if rate-limited).
+2. For each company with a valid `domain`, run **1–2** WebSearch queries from `suggested_queries` (prioritize `site:<domain>` queries).
+3. WebFetch promising career-page URLs; extract title, location, posting date.
+4. Tag results `source: target_company` and dedupe against `seen_jobs.json`.
+5. Apply employer filter: in-house employers on the list are pre-qualified; still veto if posting is at an agency subsidiary or below salary floor.
+6. Over multiple weekly `/scrape` runs, the rotation covers the full list (~55 runs at 50/batch).
+
+### freehire company filter (when company is in corpus)
+
+If a batch company appears in freehire results, also try:
+
+```bash
+bun run .agents/skills/freehire-search/cli/src/cli.ts search -q "marketing manager" --country CA --jobage 3 --format json
+```
+
+Match results against batch company names; use `--company <slug>` when slug is known from a prior freehire hit.
+
+### Reset rotation
+
+```bash
+python3 tools/company_scan_batch.py --reset
+```
